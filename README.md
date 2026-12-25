@@ -2,7 +2,7 @@
 
 I'm a computer science student graduating in 2027, specializing in AI, machine learning and IoT. I build tools that help developers catch API failures and apps that bring machine learning into everyday tasks.
 
-[Portfolio](https://my-portfolio-2026-blond.vercel.app/) · [All repositories](https://github.com/Parv-Upadhyay?tab=repositories)
+[All repositories](https://github.com/Parv-Upadhyay?tab=repositories)
 
 ## Featured project · [ChangeProof AI](https://github.com/Parv-Upadhyay/ChangeProof-AI)
 
