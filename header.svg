@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+<title>Parv Upadhyay | Applied AI and backend engineering</title>
+<defs>
+<linearGradient id="ink"><stop stop-color="#0c1529"/><stop offset="1" stop-color="#122c42"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#5eead4" stop-opacity="0"/><stop offset=".34" stop-color="#5eead4"/><stop offset="1" stop-color="#929aff"/></linearGradient>
+</defs>
+<rect width="1000" height="220" fill="url(#ink)"/>
+<g stroke="url(#wave)" fill="none" stroke-width="1.4"><path d='M530 65 C640 230 676 -125 792 110 S932 310 1040 65'/> <path d='M530 69 C640 221 676 -111 792 110 S932 298 1040 69'/> <path d='M530 73 C640 212 676 -97 792 110 S932 286 1040 73'/> <path d='M530 77 C640 203 676 -83 792 110 S932 274 1040 77'/> <path d='M530 81 C640 194 676 -69 792 110 S932 262 1040 81'/> <path d='M530 85 C640 185 676 -55 792 110 S932 250 1040 85'/> <path d='M530 89 C640 176 676 -41 792 110 S932 238 1040 89'/> <path d='M530 93 C640 167 676 -27 792 110 S932 226 1040 93'/> <path d='M530 97 C640 158 676 -13 792 110 S932 214 1040 97'/> <path d='M530 101 C640 149 676 1 792 110 S932 202 1040 101'/> <path d='M530 105 C640 140 676 15 792 110 S932 190 1040 105'/> <path d='M530 109 C640 131 676 29 792 110 S932 178 1040 109'/> <path d='M530 113 C640 122 676 43 792 110 S932 166 1040 113'/> <path d='M530 117 C640 113 676 57 792 110 S932 154 1040 117'/> <path d='M530 121 C640 104 676 71 792 110 S932 142 1040 121'/> <path d='M530 125 C640 95 676 85 792 110 S932 130 1040 125'/> <path d='M530 129 C640 86 676 99 792 110 S932 118 1040 129'/> <path d='M530 133 C640 77 676 113 792 110 S932 106 1040 133'/> <path d='M530 137 C640 68 676 127 792 110 S932 94 1040 137'/> <path d='M530 141 C640 59 676 141 792 110 S932 82 1040 141'/> <path d='M530 145 C640 50 676 155 792 110 S932 70 1040 145'/> <path d='M530 149 C640 41 676 169 792 110 S932 58 1040 149'/> <path d='M530 153 C640 32 676 183 792 110 S932 46 1040 153'/> <path d='M530 157 C640 23 676 197 792 110 S932 34 1040 157'/> <path d='M530 161 C640 14 676 211 792 110 S932 22 1040 161'/></g>
+<path stroke="#57e4ca" stroke-width="5" d="M50 48h54"/>
+<text x="46" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700" fill="#f4f9ff">Parv Upadhyay</text>
+<text x="50" y="166" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#99eee2">Applied AI &amp; backend engineering</text>
+</svg>
